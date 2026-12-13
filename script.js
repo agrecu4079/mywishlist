@@ -1,7 +1,7 @@
 /* =====================================================================
    EDIT THIS SECTION: everything on the page is controlled from here
    ===================================================================== */
-const OWNER_NAME   = "[Insert Name]";            // shows as "[Name]'s Christmas List"
+const OWNER_NAME   = "Andrei";            // shows as "[Name]'s Christmas List"
 const SUBTITLE     = "Gift ideas for the holidays. Thank you for thinking of me!";
 const LAST_UPDATED = "Prices last checked Dec 13, 2026";   // set "" to hide
 const FOOTER_TEXT  = "Merry Christmas and happy holidays!";
@@ -25,7 +25,7 @@ const RIGHT_IMAGE  = "";    // e.g. "images/right.png"
      oldPrice : optional earlier price. If different, the card shows the change.
      note     : optional short note, such as size or color                   */
 const ITEMS = [
-  { name:"Cozy Knit Sweater",    url:"https://example.com/sweater",    img:"images/item1.svg", price:64.99,  oldPrice:79.99,  note:"Size M, forest green" },
+  { name:"Fantek E1 Screwdriver",    url:"https://www.amazon.com/Fanttik-Screwdriver-Precision-E1-MAX/dp/B0BGWRWRX2/ref=sr_1_6?crid=EQ9WM2MLIJ52&dib=eyJ2IjoiMSJ9.6pxABPHrCENSHTVCAGeqlVhhuXHOxpdcXmtPH9qx5cwDG58ze5lWeh8d2HndLD_5rMDAx5CppvhO7IS9zARXV-V-N916uB8eKJ07tbgwltzbdSbaX4svahqLlDZcvmqlCdI85jIzA3M5JeWXi5Hy3QLog7_ruG7q5sPpTr6IDP_0ntZMPNFSNeBFE03FbCsgaAabwxA8_3SrSfMLAOIZCO3RSZVUpxqdvKKexGH5SeJ9lr1bOXLjSdH1KVINyxfJO7raC2lUQC1wDXQwDNaQP6oiHVde7W2dqBEZl3M2eKw.UcFlTNMAVGeU9fW2WMI9X2uvtiU8pDdQQiOTATyTW0o&dib_tag=se&keywords=fantek%2Bscrewdriver&qid=1797180301&sprefix=fantek%2Bscrewdri%2Caps%2C149&sr=8-6&th=1",    img:"images/item1.svg", price:38.97,  oldPrice:59.97,  note:"For hardware projects and PC Building" },
   { name:"Wireless Headphones",  url:"https://example.com/headphones", img:"images/item2.svg", price:129.00, note:"Any color is fine" },
   { name:"Board Game Night Set", url:"https://example.com/board-game", img:"images/item3.svg", price:39.99,  oldPrice:44.50 },
   { name:"Hot Cocoa Gift Tin",   url:"https://example.com/cocoa",      img:"images/item4.svg", price:26.50,  oldPrice:24.00,  note:"The extra marshmallows kind" }

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Insert Name]'s Christmas List</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<header class="hero" id="hero">
+  <div class="hero-inner">
+    <div class="tree" id="treeLeft" aria-hidden="true"></div>
+    <div class="title-wrap">
+      <h1 id="title">[Insert Name]'s Christmas List</h1>
+      <p class="sub" id="subtitle"></p>
+    </div>
+    <div class="tree" id="treeRight" aria-hidden="true"></div>
+  </div>
+</header>
+
+<main>
+  <section class="summary" aria-label="List totals">
+    <div><span>Gifts</span><strong id="sCount">0</strong></div>
+    <div><span>List total</span><strong id="sTotal">$0</strong></div>
+    <div id="sSaveBox"><span>Price drops</span><strong id="sSave">$0</strong></div>
+    <label class="sort">Sort by
+      <select id="sort">
+        <option value="default">My order</option>
+        <option value="low">Price: low to high</option>
+        <option value="high">Price: high to low</option>
+      </select>
+    </label>
+  </section>
+  <p class="updated" id="updated"></p>
+
+  <section id="grid" class="grid" aria-label="Wish list"></section>
+</main>
+
+<footer><p id="footerText"></p></footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -9,7 +9,7 @@ const CURRENCY     = "$";
 
 /* Banner: a wide image behind the title. Best size about 1600 x 400.
    Put your file in the images folder and set its path. Use "" for no banner. */
-const BANNER_IMAGE = "images/banner.svg";
+const BANNER_IMAGE = "images/banner.avif";
 
 /* Corner decorations. true = pixel Christmas trees, false = none.
    Or give your own image paths (small, square-ish PNG/SVG works best). */
